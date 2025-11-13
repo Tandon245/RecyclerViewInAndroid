@@ -11,10 +11,7 @@ class RcAdapter(
     val context: Context,
     private val foodList: List<RvDataClass>,
     private val onItemClick: (item: String) -> Unit
-) :
-
-
-    RecyclerView.Adapter<RcAdapter.MyViewHolder>() {
+) : RecyclerView.Adapter<RcAdapter.MyViewHolder>() {
     override fun onCreateViewHolder(
         parent: ViewGroup,
         viewType: Int
